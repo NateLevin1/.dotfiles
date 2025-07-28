@@ -1,0 +1,5 @@
+# MUST run the following:
+# git config --global core.excludesFile '~/.gitignore_global'
+
+.DS_Store
+

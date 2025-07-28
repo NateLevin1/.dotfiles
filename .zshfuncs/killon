@@ -1,0 +1,23 @@
+killon() {
+    if [[ -z $1 ]]; then
+        echo "Usage: killon <port>"
+        return 1
+    fi
+
+    local port="$1"
+    local pids
+
+    # Get the list of PIDs listening on the specified port
+    pids=$(lsof -ti :$port)
+
+    if [[ -z $pids ]]; then
+        echo "No processes found listening on port $port"
+        return 0
+    fi
+
+    # Kill the processes
+    for pid in $pids; do
+        echo "Killing process $pid"
+        kill -9 $pid
+    done
+}

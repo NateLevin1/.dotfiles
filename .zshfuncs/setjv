@@ -1,0 +1,19 @@
+if [[ "$1" = "8" ]]
+then
+    export JAVA_HOME=$(/usr/libexec/java_home -v 1.8.0_292)
+elif [[ "$1" = "8x" ]]
+then
+    export JAVA_HOME=$(/usr/libexec/java_home -v 1.8.0_171)
+elif [[ "$1" = "11" ]]
+then
+    export JAVA_HOME=$(/usr/libexec/java_home -v 11.0.27)
+elif [[ "$1" = "20" ]]
+then
+    export JAVA_HOME=$(/usr/libexec/java_home -v 20.0.1)
+elif [[ "$1" = "21" ]]
+then
+    export JAVA_HOME=$(/usr/libexec/java_home -v 21.0.7)
+else
+    echo "Unknown option '$1'.\nAvailable:"
+    /usr/libexec/java_home -V
+fi

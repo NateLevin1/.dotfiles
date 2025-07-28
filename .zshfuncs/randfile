@@ -1,0 +1,5 @@
+files=(*);
+: $RANDOM
+i=$((RANDOM % ${#files[@]} + 1));
+echo "${files[i]}";
+

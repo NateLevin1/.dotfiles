@@ -1,0 +1,21 @@
+# do some riglet-ing
+riglet terminal | lolcat
+
+# say the date
+DaySuffix() {
+  case `date +%d` in
+    01|21|31) echo "st";;
+    02|22)    echo "nd";;
+    03|23)    echo "rd";;
+    *)       echo "th";;
+  esac
+}
+echo $(date +"%A, %B %e`DaySuffix`")
+
+# Show an image
+(
+cd ~/Pictures/TerminalStartup && 
+chafa -c 256 -s 30 $(randfile)
+)
+echo ""
+

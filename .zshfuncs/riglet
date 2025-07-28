@@ -1,0 +1,6 @@
+# Figlet with a random font
+(
+cd $(figlet -I2) &&
+figlet -f $(randfile) $1 &&
+echo "(`randfile`)"
+)
