@@ -52,7 +52,7 @@ setjv 8 # use m1 optimized jv
 startup
 
 # bun completions
-[ -s "/Users/sharondlevin/.bun/_bun" ] && source "/Users/sharondlevin/.bun/_bun"
+# [ -s "/Users/sharondlevin/.bun/_bun" ] && source "/Users/sharondlevin/.bun/_bun"
 
 # Bun
 export BUN_INSTALL="/Users/sharondlevin/.bun"
@@ -80,5 +80,4 @@ export PATH="$ANDROID_HOME/tools:$ANDROID_HOME/tools/bin:$ANDROID_HOME/platform-
 # hype.supply
 alias i-yt-dlp='OUTPUT_DIR="$(pwd)" bun "/Users/sharondlevin/Documents/VS Code Git Repositories/hype.supply/scripts/interactive-yt-dlp.js"'
 
-# Created by `pipx` on 2025-07-06 03:54:46
-export PATH="$PATH:/Users/sharondlevin/.local/bin"
+export PATH="$PATH:/Users/nlevin/.local/bin"
