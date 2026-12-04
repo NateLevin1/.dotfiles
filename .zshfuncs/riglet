@@ -1,6 +1,14 @@
 # Figlet with a random font
-(
-cd $(figlet -I2) &&
-figlet -f $(randfile) $1 &&
-echo "(`randfile`)"
-)
+emulate -L zsh
+local font_dir font
+local -a fonts
+
+font_dir=$(figlet -I2) || return
+fonts=("$font_dir"/*.flf(N-.))
+if (( ! ${#fonts} )); then
+  print -ru2 -- "riglet: no FIGlet fonts found in $font_dir"
+  return 1
+fi
+
+font=${fonts[RANDOM % ${#fonts} + 1]}
+figlet -f "$font" -- "$@" && print -r -- "(${font:t})"
