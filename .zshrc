@@ -46,7 +46,7 @@ autoload -Uz startup
 autoload -Uz setjv
 autoload -Uz whatson
 autoload -Uz killon
-setjv 8 # use m1 optimized jv
+setjv 21
 
 # -- STARTUP
 startup
@@ -81,3 +81,18 @@ export PATH="$ANDROID_HOME/tools:$ANDROID_HOME/tools/bin:$ANDROID_HOME/platform-
 alias i-yt-dlp='OUTPUT_DIR="$(pwd)" bun "/Users/sharondlevin/Documents/VS Code Git Repositories/hype.supply/scripts/interactive-yt-dlp.js"'
 
 export PATH="$PATH:/Users/nlevin/.local/bin"
+
+# >>> conda initialize >>>
+# !! Contents within this block are managed by 'conda init' !!
+__conda_setup="$('/opt/homebrew/Caskroom/miniconda/base/bin/conda' 'shell.zsh' 'hook' 2> /dev/null)"
+if [ $? -eq 0 ]; then
+    eval "$__conda_setup"
+else
+    if [ -f "/opt/homebrew/Caskroom/miniconda/base/etc/profile.d/conda.sh" ]; then
+        . "/opt/homebrew/Caskroom/miniconda/base/etc/profile.d/conda.sh"
+    else
+        export PATH="/opt/homebrew/Caskroom/miniconda/base/bin:$PATH"
+    fi
+fi
+unset __conda_setup
+# <<< conda initialize <<<
